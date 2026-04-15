@@ -1,0 +1,5 @@
+services:
+  restaurant-service:
+    image: mouhamedclavel/restaurant-service:latest
+    ports:
+      - '8081:8081'
